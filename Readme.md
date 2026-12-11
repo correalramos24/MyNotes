@@ -6,13 +6,6 @@ A simple but detail-oriented task and notes app.
 * Store notes, with plain text and from a file
 * Store simple tasks
 
-# USAGE
-
-```
-export PYTHONPATH="path/to/MyNotes/root/folder"
-python3 app/main.py
-```
-
 ## TODO - ROADMAP
 * Add support for subtasks
 * Add git-repo for persistance

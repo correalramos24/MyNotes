@@ -25,14 +25,6 @@ class GenericObject:
 
 
 @dataclass
-class Note(GenericObject):
-    content: str
-
-    def __hash__(self) -> int:
-        return super().__hash__()
-
-
-@dataclass
 class FileNote(GenericObject):
     file_path: Path
 
