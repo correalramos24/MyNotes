@@ -33,3 +33,10 @@ function ensure_venv ()
 
 # Ensure and activate venv
 ensure_venv || exit 1
+
+# Add token to the env if token.txt present at PROJECT_ROOT
+TOKEN_FILE="${PROJECT_ROOT}/token.txt"
+if [[ -r "${TOKEN_FILE}" ]]; then
+    export TELEGRAM_TOKEN="$(cat "${TOKEN_FILE}")"
+    echo "Exported TOKEN from ${TOKEN_FILE}"
+fi
